@@ -1,5 +1,5 @@
 # YOLOV8 Parking Management
-### Versi Modifikasi [Masukkan Nama Versi Anda, cth: TGRafi-v1.0]
+### Versi Modifikasi TGRafi-v1.0
 
 "Tugas Mata Kuliah Artificial Intelligence tentang manajemen parkir real-time menggunakan model YOLOv8 dan tracking objek. Proyek ini merupakan modifikasi dari repositori RizwanMunawar."
 
